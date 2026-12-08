@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-card">
+    <header class="game-header">
+      <h1>Rock Paper Scissors</h1>
+      <p class="instruction">Choose your move and challenge the computer!</p>
+    </header>
+
+    <section class="choices" aria-label="Choose your move">
+      <button class="choice-btn" data-choice="rock" type="button">
+        <span class="emoji">🪨</span>
+        <span class="label">Rock</span>
+      </button>
+      <button class="choice-btn" data-choice="paper" type="button">
+        <span class="emoji">📄</span>
+        <span class="label">Paper</span>
+      </button>
+      <button class="choice-btn" data-choice="scissors" type="button">
+        <span class="emoji">✂️</span>
+        <span class="label">Scissors</span>
+      </button>
+    </section>
+
+    <section class="battle" aria-live="polite">
+      <div class="side">
+        <span class="side-label">You</span>
+        <span class="moves" id="player-move">❔</span>
+      </div>
+      <div class="vs">VS</div>
+      <div class="side">
+        <span class="side-label">Computer</span>
+        <span class="moves" id="computer-move">❔</span>
+      </div>
+    </section>
+
+    <p class="result" id="result">Make your move to start the game.</p>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-box">
+        <span class="score-label">Player</span>
+        <span class="score-value" id="player-score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">Computer</span>
+        <span class="score-value" id="computer-score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="score-label">Draws</span>
+        <span class="score-value" id="draw-score">0</span>
+      </div>
+    </section>
+
+    <button class="reset-btn" id="reset-btn" type="button">Reset Game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
